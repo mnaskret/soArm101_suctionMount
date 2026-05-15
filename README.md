@@ -1,6 +1,6 @@
 # SO-ARM101 Suction Mount
 
-![SO-ARM101 suction mount overview](docs/images/IMG_1895.JPEG)
+![SO-ARM101 suction mount overview](docs/images/setup-overview.png)
 
 This repository contains the `.stl` exports, editable part files, and URDF for a suction-based end effector for the SO-ARM101 robot arm.
 
@@ -10,15 +10,9 @@ If you use a different suction cup, pump, or holder geometry, expect to make sma
 
 ## Preview
 
-Generated assembly preview:
+Generated assembly overview:
 
-![SO-ARM101 suction mount overview](docs/images/setup-overview.png)
-
-Suction tool close-up:
-
-![SO-ARM101 suction tool detail](docs/images/suction-tool-detail.png)
-
-These images are generated from the URDF and mesh files in this repository using `scripts/render_readme_images.py`.
+![SO-ARM101 suction mount overview](docs/images/IMG_1895.JPEG)
 
 ## Design Note
 
